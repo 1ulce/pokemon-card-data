@@ -1,6 +1,8 @@
 ---
 schema_version: 2
 slug: zoroark
+external_link:
+  cabt_id: 137
 name:
   ja: ゾロアーク
   en: Zoroark

@@ -1,6 +1,8 @@
 ---
 schema_version: 2
 slug: archen
+external_link:
+  cabt_id: 603
 name:
   ja: アーケン
   en: Archen

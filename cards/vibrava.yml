@@ -1,6 +1,8 @@
 ---
 schema_version: 2
 slug: vibrava
+external_link:
+  cabt_id: 188
 name:
   ja: ビブラーバ
   en: Vibrava

@@ -1,6 +1,8 @@
 ---
 schema_version: 2
 slug: decidueye
+external_link:
+  cabt_id: 129
 name:
   ja: ジュナイパー
   en: Decidueye

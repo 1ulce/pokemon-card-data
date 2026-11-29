@@ -1,6 +1,8 @@
 ---
 schema_version: 2
 slug: seedot
+external_link:
+  cabt_id: 68
 name:
   ja: タネボー
   en: Seedot

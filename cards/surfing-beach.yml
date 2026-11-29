@@ -1,6 +1,8 @@
 ---
 schema_version: 2
 slug: surfing-beach
+external_link:
+  cabt_id: 1262
 name:
   ja: なみのりビーチ
   en: Surfing Beach

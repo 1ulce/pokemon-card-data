@@ -1,6 +1,8 @@
 ---
 schema_version: 2
 slug: cascoon
+external_link:
+  cabt_id: 853
 name:
   ja: マユルド
   en: Cascoon

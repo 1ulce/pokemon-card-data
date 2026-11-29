@@ -1,6 +1,8 @@
 ---
 schema_version: 2
 slug: nickit
+external_link:
+  cabt_id: 690
 name:
   ja: クスネ
   en: Nickit

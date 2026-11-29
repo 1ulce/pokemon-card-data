@@ -1,6 +1,8 @@
 ---
 schema_version: 2
 slug: bruxish
+external_link:
+  cabt_id: 180
 name:
   ja: ハギギシリ
   en: Bruxish

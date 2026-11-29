@@ -1,6 +1,8 @@
 ---
 schema_version: 2
 slug: electrike-2
+external_link:
+  cabt_id: 736
 name:
   ja: ラクライ
   en: Electrike

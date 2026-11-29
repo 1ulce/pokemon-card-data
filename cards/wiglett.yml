@@ -1,6 +1,8 @@
 ---
 schema_version: 2
 slug: wiglett
+external_link:
+  cabt_id: 50
 name:
   ja: ウミディグダ
   en: Wiglett

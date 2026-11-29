@@ -1,6 +1,8 @@
 ---
 schema_version: 2
 slug: alcremie-2
+external_link:
+  cabt_id: 769
 name:
   ja: マホイップ
   en: Alcremie

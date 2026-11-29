@@ -1,6 +1,8 @@
 ---
 schema_version: 2
 slug: n-s-darmanitan
+external_link:
+  cabt_id: 258
 name:
   ja: Nのヒヒダルマ
   en: N's Darmanitan

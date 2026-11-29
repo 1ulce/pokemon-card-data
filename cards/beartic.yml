@@ -1,6 +1,8 @@
 ---
 schema_version: 2
 slug: beartic
+external_link:
+  cabt_id: 507
 name:
   ja: ツンベアー
   en: Beartic

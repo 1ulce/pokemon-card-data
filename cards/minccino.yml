@@ -1,6 +1,8 @@
 ---
 schema_version: 2
 slug: minccino
+external_link:
+  cabt_id: 555
 name:
   ja: チラーミィ
   en: Minccino

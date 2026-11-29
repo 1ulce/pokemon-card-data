@@ -21,6 +21,7 @@ index/
   by-regulation.json         regulation_mark → [slug, ...]
   by-type.json               card_type → [slug, ...]
   by-energy.json             energy_type → [slug, ...]
+  cabt_id_to_slug.json       cabt_id → slug (1:1, cards in the cabt competitive pool)
 meta.yml                     schema_version / generated_at / total_faces
 ```
 
@@ -43,6 +44,8 @@ curl https://raw.githubusercontent.com/1ulce/pokemon-card-data/main/index/all.js
 ```yaml
 schema_version: 2
 slug: pikachu-ex                        # ASCII unique key
+external_link:                          # present only when the card has an external ID
+  cabt_id: 1                            # ID in the cabt competitive pool (see index/cabt_id_to_slug.json)
 
 name:
   ja: ピカチュウex
@@ -57,6 +60,7 @@ retreat_cost: 1
 regulation_mark: H                      # H | I | J | null
 
 meta_tags: [ex]                         # ex / mega / ace_spec / tera ...
+                                        # (tera = Terastal, from the PTCGL client's card data)
 
 evolves_from:
   ja: ピチュー
