@@ -52,19 +52,6 @@ printings:
   regulation_mark: J
   regulation_mark_unprinted: false
   image_url: https://www.pokemon-card.com/assets/images/card_images/large/M6/050411_T_DENSETSUNOYOUGANDOU.jpg
-- language: ja
-  set_code: M6
-  set_mark: M6
-  set_name: ストームエメラルダ
-  collector_number: '076'
-  collector_number_unprinted: false
-  rarity: U
-  rarity_unprinted: false
-  illustrator: akagi
-  illustrator_unprinted: false
-  regulation_mark: J
-  regulation_mark_unprinted: false
-  image_url:
 - language: en
   set_code: DLR
   set_mark: DLR
@@ -78,16 +65,3 @@ printings:
   regulation_mark: J
   regulation_mark_unprinted: false
   image_url: https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_094_R_EN_XS.png
-- language: en
-  set_code: DLR
-  set_mark: DLR
-  set_name: Mega Evolution—Delta Reign
-  collector_number: '95'
-  collector_number_unprinted: false
-  rarity: U
-  rarity_unprinted: false
-  illustrator:
-  illustrator_unprinted: false
-  regulation_mark: J
-  regulation_mark_unprinted: false
-  image_url: https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_095_R_EN_XS.png
