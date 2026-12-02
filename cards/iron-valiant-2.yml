@@ -11,7 +11,8 @@ energy_type: Psychic
 hp: 130
 retreat_cost: 2
 regulation_mark: H
-meta_tags: []
+meta_tags:
+- future
 evolves_from:
   ja:
   en:

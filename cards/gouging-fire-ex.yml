@@ -15,6 +15,7 @@ retreat_cost: 2
 regulation_mark: H
 meta_tags:
 - ex
+- ancient
 evolves_from:
   ja:
   en:

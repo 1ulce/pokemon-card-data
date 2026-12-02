@@ -11,7 +11,8 @@ energy_type: Lightning
 hp: 140
 retreat_cost: 3
 regulation_mark: H
-meta_tags: []
+meta_tags:
+- future
 evolves_from:
   ja:
   en:

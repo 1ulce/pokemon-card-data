@@ -13,7 +13,8 @@ energy_type:
 hp:
 retreat_cost:
 regulation_mark: H
-meta_tags: []
+meta_tags:
+- future
 evolves_from:
   ja:
   en:

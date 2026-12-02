@@ -13,6 +13,7 @@ retreat_cost: 3
 regulation_mark: H
 meta_tags:
 - ex
+- future
 evolves_from:
   ja:
   en:

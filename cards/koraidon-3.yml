@@ -13,7 +13,8 @@ energy_type: Fighting
 hp: 130
 retreat_cost: 2
 regulation_mark: H
-meta_tags: []
+meta_tags:
+- ancient
 evolves_from:
   ja:
   en:
